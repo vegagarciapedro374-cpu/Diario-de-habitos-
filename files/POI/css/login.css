@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: url('/POI/imgs/starry-night-sky-free-photo.jpg') center / cover fixed no-repeat;
+    background-color: #0b132b;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background: transparent;
+    padding: 15px;
+    width: 100%;
+    max-width: 380px;
+}
+
+h1,
+h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+fieldset {
+    background-color: rgba(25, 45, 75, 0.336);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.137);
+    padding: 25px 28px;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.308);
+    width: 100%;
+    margin: 0;
+}
+
+legend {
+    color: #ffffff;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label,
+label {
+    display: block;
+    font-size: 14px;
+    color: #f8fafc;
+    margin-bottom: 6px;
+}
+
+.campo input,
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #0f172a;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button,
+input[type="submit"],
+input[type="reset"] {
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-entrar,
+input[type="submit"] {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.158);
+}
+
+.btn-entrar:hover,
+input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-reiniciar,
+input[type="reset"] {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.253);
+}
+
+.btn-reiniciar:hover,
+input[type="reset"]:hover {
+    background-color: rgba(255, 255, 255, 0.185);
+}
+
+footer {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 12px;
+    color: #e2e8f0;
+}
